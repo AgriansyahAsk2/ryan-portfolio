@@ -64,8 +64,8 @@ a{color:#121417}a:hover{color:#000}
 .proof::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-110%);animation:proofsheen linear both;animation-timeline:view();animation-range:entry 60% cover 50%;pointer-events:none}
 @keyframes proofsheen{to{transform:translateX(110%)}}
 @media (max-width:720px){.proofout{flex-basis:100%;max-width:100%}.proof{--r:0deg!important}}
-html,body{-webkit-user-select:text;user-select:text}
-img{-webkit-touch-callout:default}
+html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img,svg,video{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none}
 .tilt{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .tilt:hover{transform:rotate(-1.5deg) translateY(-6px)}
 .key{transition:transform .15s ease,box-shadow .15s ease}
@@ -564,6 +564,7 @@ img{-webkit-touch-callout:default}
 </div>
 
 <script>
+(function(){var b=function(e){e.preventDefault()};['contextmenu','copy','cut','dragstart','selectstart'].forEach(function(t){document.addEventListener(t,b)});document.querySelectorAll('img').forEach(function(i){i.setAttribute('draggable','false')});document.addEventListener('keydown',function(e){var k=(e.key||'').toLowerCase();if((e.ctrlKey||e.metaKey)&&['c','x','s','u','a','p'].indexOf(k)>-1)e.preventDefault()})})();
 (function(){var v=document.querySelector('video');if(!v)return;var m=matchMedia('(prefers-reduced-motion: reduce)');function s(){if(m.matches)v.pause();else{var p=v.play();p&&p.catch&&p.catch(function(){})}}s();m.addEventListener&&m.addEventListener('change',s)})();
 </script>
 </body>
