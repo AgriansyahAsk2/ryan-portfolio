@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">PackCues</title>
+  <desc id="desc">A simple tapered skincare bottle with a magenta editing pencil.</desc>
+
+  <path d="M47 40c-3 3-8 5-9 11-3 12-5 29-6 42-1 9 7 14 24 14s25-5 24-14c-1-13-3-30-6-42-1-6-6-8-9-11Z" fill="#F6F3EF" stroke="#182B45" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M44 19c0-2 24-2 24 0v23c0 2-24 2-24 0Z" fill="#E7E0DC" stroke="#182B45" stroke-width="3"/>
+  <path d="M44 19c0-2 24-2 24 0s-24 2-24 0Z" fill="#F6F3EF" stroke="#182B45" stroke-width="2.4"/>
+
+  <path d="M40 79c5-2 9 2 14 0 4-1 7-1 10 0" fill="none" stroke="#687386" stroke-width="1.8" stroke-linecap="round"/>
+
+  <path d="m74 77 5-12 15-15 8 8-15 15Z" fill="#D0206A" stroke="#182B45" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="m74 77 5-12 5 5Z" fill="#182B45"/>
+</svg>
