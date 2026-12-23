@@ -141,6 +141,22 @@ header:has(.navt){position:relative;flex-wrap:nowrap!important}
 .navt~nav .navlink:hover{background:#E9E6DC}
 .navt~nav .btn{margin:8px 0 0!important;justify-content:center;text-align:center}
 }
+
+@media (max-width:1035px){
+.herogrid{gap:28px!important}
+.herotext{display:contents!important}
+.herotext>*{flex:0 0 100%;min-width:0;box-sizing:border-box}
+.heropic{order:1;flex:0 1 440px!important;box-sizing:border-box;margin-top:12px}
+.herotext>.herologos{order:2}
+}
+@media (max-width:480px){
+.heroctas{display:grid!important;grid-template-columns:1fr 1fr}
+.heroctas>.btn{width:auto!important;justify-content:center;text-align:center}
+.heroctas>.btn:first-child{grid-column:1/-1}
+.herologos>span:last-child{display:grid!important;grid-template-columns:1fr 1fr;width:100%}
+.herologos>span:last-child>span{width:auto!important}
+.heropic>.quota{right:62px!important;bottom:84px!important}
+}
 </style>
 
 </head>
@@ -196,20 +212,20 @@ header:has(.navt){position:relative;flex-wrap:nowrap!important}
 
 <!-- HERO -->
 <section id="top" class="dots" style="border-top: 1px solid #DEDACF; border-bottom: 1px solid #DEDACF">
-<div style="max-width: 1280px; margin: 0 auto; padding: 72px 40px 80px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
-<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<div class="herogrid" style="max-width: 1280px; margin: 0 auto; padding: 72px 40px 80px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div class="herotext" style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
 <div class="rise" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.06em">
 <span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; background: #121417; color: #C8F15A; border-radius: 999px"><span class="live" aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #C8F15A"></span>AVAILABLE TO GROW YOUR SALES</span>
 <span style="color: #4A4F57">MARKETING AUTOMATION &amp; EMAIL</span>
 </div>
 <h1 class="rise d1" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(48px, 6.6vw, 98px); line-height: 0.95; letter-spacing: -0.035em">More sales, <span class="serif" style="font-size: 1.08em; color: #E2502E">on autopilot.</span></h1>
 <p class="rise d2" style="margin: 0; font-size: 20px; color: #3C4148; max-width: 580px">I build the email flows, outbound and CRM pipelines that turn leads into revenue. Then I prove it, down to the closed deal.</p>
-<div class="rise d3" style="display: flex; flex-wrap: wrap; gap: 12px">
+<div class="rise d3 heroctas" style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="mailto:ahmadagriansyah1@gmail.com" class="btn" style="padding: 16px 26px; background: #E2502E; color: #FFFFFF; border-radius: 14px; text-decoration: none; font-weight: 600">Let's grow your sales <span class="arr">→</span></a>
 <a href="https://linkedin.com/in/ahmad-agriansyah" aria-label="LinkedIn" title="LinkedIn" class="btn" style="display: inline-flex; align-items: center; gap: 10px; justify-content: center; width: 54px; height: 54px; box-sizing: border-box; background: #FFFFFF; border: 1.5px solid #DEDACF; border-radius: 14px"><img src="/assets/8016f51a8db03e05f08e5d52abfac572.svg" alt="" style="width: 24px; height: 24px; display: block"></a>
 <a href="https://github.com/AgriansyahAsk2" aria-label="GitHub" title="GitHub" class="btn" style="display: inline-flex; align-items: center; gap: 10px; justify-content: center; width: 54px; height: 54px; box-sizing: border-box; background: #FFFFFF; border: 1.5px solid #DEDACF; border-radius: 14px"><img src="/assets/8cbf4d99b9b39003fdf46ce2c61cd6f7.svg" alt="" style="width: 24px; height: 24px; display: block"></a>
 </div>
-<div class="rise d4" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; padding-top: 10px; border-top: 1px solid #DEDACF">
+<div class="rise d4 herologos" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; padding-top: 10px; border-top: 1px solid #DEDACF">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; color: #4A4F57; padding-top: 14px">RESULTS DELIVERED FOR</span>
 <span style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 14px">
 <span style="width: 150px; height: 64px; box-sizing: border-box; background: #FFFFFF; border-radius: 14px; overflow: hidden; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 0 #DEDACF"><img src="/assets/d4678c56b1d6f576b05551affc6ecdf5.webp" alt="AsiaQuest" style="max-width: 130px; max-height: 54px; display: block"></span><span style="width: 150px; height: 64px; box-sizing: border-box; background: #FFFFFF; border-radius: 14px; overflow: hidden; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 0 #DEDACF"><img src="/assets/fff6860b9108f020c5d82868f0a5754c.webp" alt="CP Prima" style="max-width: 130px; max-height: 50px; display: block"></span><span style="width: 150px; height: 64px; box-sizing: border-box; background: #000000; border-radius: 14px; overflow: hidden; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 0 #DEDACF"><img src="/assets/0e7c4216d8d8636b5dbb57638c9d1ee0.webp" alt="Fiesta Seafood" style="width: 96px; height: 96px; display: block"></span><span style="width: 150px; height: 64px; box-sizing: border-box; background: #FFFFFF; border-radius: 14px; overflow: hidden; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 0 #DEDACF"><img src="/assets/24ba6b923e5639975144dd8986d2f275.webp" alt="Teknologi Konstruksi Indonesia" style="max-width: 120px; max-height: 46px; display: block"></span>
@@ -217,7 +233,7 @@ header:has(.navt){position:relative;flex-wrap:nowrap!important}
 </div>
 </div>
 
-<div class="pop d2" style="flex: 1 1 340px; max-width: 440px; position: relative; padding: 36px 30px">
+<div class="pop d2 heropic" style="flex: 1 1 340px; max-width: 440px; position: relative; padding: 36px 30px">
 <div style="position: relative; border-radius: 220px 220px 28px 28px; overflow: hidden; background: #C8F15A; aspect-ratio: 4 / 5">
 <img src="/assets/6b1433672ad71c7b2ba0591b215e2d90.jpg" alt="Ryan Agriansyah" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block">
 </div>
@@ -225,7 +241,7 @@ header:has(.navt){position:relative;flex-wrap:nowrap!important}
 <div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 28px; line-height: 1; color: #E2502E">+123%</div>
 <div style="font-size: 13px; color: #3C4148">email sales</div>
 </div>
-<div class="bob2" style="position: absolute; bottom: 70px; right: -10px; --r: 3deg; transform: rotate(3deg); background: #121417; color: #F4F2EC; border-radius: 16px; padding: 12px 16px; box-shadow: 0 14px 30px rgba(18,20,23,.22)">
+<div class="bob2 quota" style="position: absolute; bottom: 70px; right: -10px; --r: 3deg; transform: rotate(3deg); background: #121417; color: #F4F2EC; border-radius: 16px; padding: 12px 16px; box-shadow: 0 14px 30px rgba(18,20,23,.22)">
 <div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 28px; line-height: 1; color: #C8F15A">151%</div>
 <div style="font-size: 13px; color: #C9CCD1">of quota, Q4 2025</div>
 </div>
